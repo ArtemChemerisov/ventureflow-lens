@@ -1,0 +1,310 @@
+[
+  {
+    "id": "atg",
+    "name": "Autonomous Technologies Group",
+    "founder": "Dillon Erb",
+    "sector": "AI / WealthTech",
+    "stage": "Не раскрыта",
+    "preMoney": null,
+    "exitVerified": null,
+    "usVerified": null,
+    "roundOpen": null,
+    "exit": "Paperspace → DigitalOcean, 2023; $111 млн по прежнему отчёту. Личный финансовый результат не подтверждён.",
+    "description": "AI-платформа объединяет активы, обязательства и налоговые данные, включая американские счета 401(k) и IRA.",
+    "next": "Уточнить pre-money/post-money, раунд, географию клиентов, активные счета и издержки.",
+    "channel": "YC",
+    "website": null,
+    "sources": [
+      [
+        "YC · профиль ATG",
+        "https://www.ycombinator.com/companies/autonomous-technologies-group"
+      ],
+      [
+        "DigitalOcean · сделка Paperspace",
+        "https://investors.digitalocean.com/news/news-details/2023/DigitalOcean-Acquires-Paperspace-to-Expand-AI-Offerings/default.aspx"
+      ]
+    ],
+    "ratings": {
+      "team": null,
+      "technology": null,
+      "business": null,
+      "market": null,
+      "risk": null
+    },
+    "fictional": false,
+    "safeCap": null,
+    "history": null,
+    "postMoney": null
+  },
+  {
+    "id": "wakeshift",
+    "name": "Wakeshift",
+    "founder": "Eric Levine",
+    "sector": "AI / Infrastructure",
+    "stage": "YC Spring 2026",
+    "preMoney": null,
+    "exitVerified": null,
+    "usVerified": null,
+    "roundOpen": null,
+    "exit": "Berbix → Socure, 2023; около $70 млн по прежнему отчёту. Личный результат не подтверждён.",
+    "description": "SDK передаёт события AI-агентам в разных средах без периодических запросов к серверу.",
+    "next": "Проверить платящие команды США, удержание 90 дней, экономию ресурсов и условия раунда.",
+    "channel": "YC",
+    "website": null,
+    "sources": [
+      [
+        "YC · профиль Wakeshift",
+        "https://www.ycombinator.com/companies/wakeshift"
+      ]
+    ],
+    "ratings": {
+      "team": null,
+      "technology": null,
+      "business": null,
+      "market": null,
+      "risk": null
+    },
+    "fictional": false,
+    "safeCap": null,
+    "history": null,
+    "postMoney": null
+  },
+  {
+    "id": "finlete",
+    "name": "Finlete",
+    "founder": "Rob Connolly",
+    "sector": "SportsTech / FinTech",
+    "stage": "Не раскрыта",
+    "preMoney": null,
+    "exitVerified": null,
+    "usVerified": null,
+    "roundOpen": null,
+    "exit": "Компания заявляет два предыдущих экзита; независимое подтверждение отсутствует.",
+    "description": "Платформа связывает спортсменов и инвесторов. В отчёте приведены примеры спортсменов, вышедших в MLB.",
+    "next": "Проверить документы по экзитам, поступления по контрактам и текущие условия раунда.",
+    "channel": "OpenVC / public web",
+    "website": "https://invest.finlete.com/",
+    "sources": [
+      [
+        "Finlete · инвестиционная страница",
+        "https://invest.finlete.com/"
+      ]
+    ],
+    "ratings": {
+      "team": null,
+      "technology": null,
+      "business": null,
+      "market": null,
+      "risk": null
+    },
+    "fictional": false,
+    "safeCap": 18000000,
+    "history": null,
+    "postMoney": null
+  },
+  {
+    "id": "triagenics",
+    "name": "TriAgenics",
+    "founder": "Не указан в отчёте",
+    "sector": "MedTech",
+    "stage": "Ретроспектива",
+    "preMoney": 51740000,
+    "exitVerified": null,
+    "usVerified": null,
+    "roundOpen": null,
+    "exit": "Ранее продана Oregon Dental Care; финансовый результат основателя не подтверждён.",
+    "description": "Ретроспективный пример изменения оценки: $33,87 млн pre-money (2024) → $51,74 млн (2026).",
+    "next": "При новом раунде обновить оценку, проверить рынок США и результат экзита.",
+    "channel": "SEC EDGAR",
+    "website": null,
+    "sources": [
+      [
+        "SEC · Form C, 2024",
+        "https://www.sec.gov/Archives/edgar/data/1732710/000166516024000037/offeringmemoformc.pdf#page=17"
+      ],
+      [
+        "KingsCrowd · 2026",
+        "https://kingscrowd.com/triagenics-on-startengine-2026/"
+      ]
+    ],
+    "ratings": {
+      "team": null,
+      "technology": null,
+      "business": null,
+      "market": null,
+      "risk": null
+    },
+    "fictional": false,
+    "safeCap": null,
+    "history": "Историческая оценка в отчёте 2026 года; не текущий подтверждённый раунд.",
+    "postMoney": null
+  },
+  {
+    "id": "northline",
+    "name": "Northline Atlas",
+    "founder": "Maya Hart",
+    "sector": "Enterprise AI",
+    "stage": "Seed",
+    "preMoney": 28000000,
+    "exitVerified": true,
+    "usVerified": true,
+    "roundOpen": true,
+    "exit": "AtlasDesk → enterprise buyer, 2022; положительный результат.",
+    "description": "AI-агенты автоматизируют проверку документов и закупочные процессы для средних компаний США.",
+    "next": "Запросить когорты удержания и условия аллокации.",
+    "channel": "Crunchbase",
+    "website": null,
+    "sources": [],
+    "ratings": {
+      "team": 5,
+      "technology": 5,
+      "business": 4,
+      "market": 5,
+      "risk": 4
+    },
+    "fictional": true,
+    "safeCap": null,
+    "history": null,
+    "postMoney": null
+  },
+  {
+    "id": "harbor",
+    "name": "HarborGrid",
+    "founder": "Daniel Reed",
+    "sector": "ClimateTech",
+    "stage": "Seed",
+    "preMoney": 34000000,
+    "exitVerified": true,
+    "usVerified": true,
+    "roundOpen": true,
+    "exit": "Volt Harbor → strategic buyer, 2023; положительный результат.",
+    "description": "ПО для прогнозирования нагрузки и управления распределёнными энергоресурсами.",
+    "next": "Сверить контракты с энергокомпаниями и unit economics.",
+    "channel": "Harmonic",
+    "website": null,
+    "sources": [],
+    "ratings": {
+      "team": 5,
+      "technology": 4,
+      "business": 4,
+      "market": 4,
+      "risk": 5
+    },
+    "fictional": true,
+    "safeCap": null,
+    "history": null,
+    "postMoney": null
+  },
+  {
+    "id": "clearledger",
+    "name": "ClearLedger Studio",
+    "founder": "Nina Torres",
+    "sector": "FinTech",
+    "stage": "Seed",
+    "preMoney": 22500000,
+    "exitVerified": true,
+    "usVerified": true,
+    "roundOpen": true,
+    "exit": "LedgerSpring → strategic buyer, 2021; положительный результат.",
+    "description": "Платформа финансового контроля и сверки платежей для американских SMB.",
+    "next": "Проверить CAC, churn и условия защиты инвестора.",
+    "channel": "OpenVC",
+    "website": null,
+    "sources": [],
+    "ratings": {
+      "team": 4,
+      "technology": 4,
+      "business": 4,
+      "market": 4,
+      "risk": 4
+    },
+    "fictional": true,
+    "safeCap": null,
+    "history": null,
+    "postMoney": null
+  },
+  {
+    "id": "pulseyard",
+    "name": "PulseYard",
+    "founder": "Alex Morgan",
+    "sector": "HealthTech",
+    "stage": "Pre-seed",
+    "preMoney": 14500000,
+    "exitVerified": true,
+    "usVerified": true,
+    "roundOpen": true,
+    "exit": "CareFlow → healthcare buyer, 2020; положительный результат.",
+    "description": "Инструмент управления записью пациентов и загрузкой амбулаторных клиник.",
+    "next": "Проверить пилоты в клиниках и план регуляторной оценки.",
+    "channel": "YC",
+    "website": null,
+    "sources": [],
+    "ratings": {
+      "team": 4,
+      "technology": 4,
+      "business": 3,
+      "market": 4,
+      "risk": 3
+    },
+    "fictional": true,
+    "safeCap": null,
+    "history": null,
+    "postMoney": null
+  },
+  {
+    "id": "threadfleet",
+    "name": "ThreadFleet",
+    "founder": "Jordan Kim",
+    "sector": "LogisticsTech",
+    "stage": "Seed",
+    "preMoney": 19000000,
+    "exitVerified": true,
+    "usVerified": true,
+    "roundOpen": true,
+    "exit": "RouteStack → logistics buyer, 2023; положительный результат.",
+    "description": "Маркетплейс свободных складских мощностей и локальной доставки.",
+    "next": "Запросить GMV, repeat rate и take rate.",
+    "channel": "FJ Labs network",
+    "website": null,
+    "sources": [],
+    "ratings": {
+      "team": 3,
+      "technology": 3,
+      "business": 3,
+      "market": 4,
+      "risk": 3
+    },
+    "fictional": true,
+    "safeCap": null,
+    "history": null,
+    "postMoney": null
+  },
+  {
+    "id": "cobalt",
+    "name": "Cobalt Orchard",
+    "founder": "Sam Rivera",
+    "sector": "Cybersecurity",
+    "stage": "Series A",
+    "preMoney": 58500000,
+    "exitVerified": true,
+    "usVerified": true,
+    "roundOpen": true,
+    "exit": "GuardWorks → strategic buyer, 2022; положительный результат.",
+    "description": "Платформа контроля доступа облачных приложений для корпоративных команд.",
+    "next": "Наблюдать: текущая оценка выше лимита $50 млн.",
+    "channel": "SEC EDGAR",
+    "website": null,
+    "sources": [],
+    "ratings": {
+      "team": 5,
+      "technology": 4,
+      "business": 4,
+      "market": 4,
+      "risk": 3
+    },
+    "fictional": true,
+    "safeCap": null,
+    "history": null,
+    "postMoney": null
+  }
+]
